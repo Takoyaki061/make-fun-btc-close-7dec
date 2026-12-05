@@ -8,7 +8,7 @@ One exact Bitcoin price call for the Binance BTC/USDT daily close on 7 December 
 
 ## The entry
 
-> $44,350. The bounce stalls below the $45,500 December 4 close, now resistance, while ETF outflows cap the push higher and the $40,811 crash low holds as the downside pivot.
+> $44,350. The bounce stalls below the $45,500 December 4 close, now resistance, while ETF outflows cap any further push and the $40,811 crash low holds as the downside pivot.
 
 ## Run it
 
